@@ -249,7 +249,7 @@
         }
 
         if (e.type === 'keydown') {
-            // Shortcuts fire only on a fresh press with no modifier, and never while typing in a field.
+            // No modifiers, never while typing
             var modifiers = e.ctrlKey || e.shiftKey || e.altKey || e.metaKey;
             var typing = e.target.closest && e.target.closest('input:not([type=button]), textarea, select, [contenteditable]');
             if (e.repeat || typing) return;
@@ -295,6 +295,11 @@
 
 # To do
 
+- 1.0, so the home page can use Filtreur instead of its own filtering (Editor/src/home-navigation.js). It already uses the same attributes and classes:
+    - Bug: on the reading list page, clicking filters in a row sometimes shows nothing
+    - Plain links as controls: a click on a link, or on text inside it, filters and cancels the link
+    - Addresses: an optional prefix like "#~" writes the filter to the page address, followed on load and on Back
+    - Callbacks receive the filter shown
 - Refactor: sanitize() and getKeyboardShortcuts()
 - Bug: hitting Escape to unfilter a select box does not always select the "all" option
 - Maybe: add unselected_filter CSS class?
