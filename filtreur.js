@@ -1,12 +1,13 @@
 ////////////////////////////////////////////////////////////////////////
 //
 // Filtreur.js
-// 0.92 beta
-// 13 Nov 2026
+// 0.92
+// Updated: 13 Nov 2026
+// Published: 24 Mar 2019
 //
 // www.achrafkassioui.com/filtreur/
 //
-// Copyright (C) 2026 Achraf Kassioui
+// Copyright (C) 2019-2026 Achraf Kassioui
 //
 // This program is free software: you can redistribute it and/or modify
 // it under the terms of the GNU General Public License as published by
@@ -281,29 +282,3 @@
 
     return filtreur;
 });
-
-/*
-
-# Log
-
-- 2 Sep 2026: added Command/Meta modifier exception to keyboard shortcuts
-- 13 Nov 2026: keyboard shortcuts ignore held keys and typing in fields
-
-*/
-
-/*
-
-# To do
-
-- 1.0, so the home page can use Filtreur instead of its own filtering (Editor/src/home-navigation.js). It already uses the same attributes and classes:
-    - Bug: on the reading list page, clicking filters in a row sometimes shows nothing
-    - Plain links as controls: a click on a link, or on text inside it, filters and cancels the link
-    - Addresses: an optional prefix like "#~" writes the filter to the page address, followed on load and on Back
-    - Callbacks receive the filter shown
-- Refactor: sanitize() and getKeyboardShortcuts()
-- Bug: hitting Escape to unfilter a select box does not always select the "all" option
-- Maybe: add unselected_filter CSS class?
-- Maybe: should controls accept multiple filters?
-- Better filter matching. For example, "programming" and "pro" should not be both selected.
-
-*/
